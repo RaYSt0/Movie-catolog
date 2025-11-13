@@ -1,0 +1,25 @@
+/* src/styles/components/SearchBar.css */
+.search-bar {
+  width: min(100%, 520px);
+}
+
+.search-bar__input {
+  width: 100%;
+  padding: 0.8rem 1rem;
+  font-size: 1rem;
+  border: 2px solid rgba(148, 163, 184, 0.35);
+  border-radius: 12px;
+  transition: border-color 0.25s ease, box-shadow 0.25s ease;
+  outline: none;
+  background: rgba(255, 255, 255, 0.9);
+  backdrop-filter: blur(4px);
+}
+
+.search-bar__input:focus {
+  border-color: #6366f1;
+  box-shadow: 0 8px 25px rgba(99, 102, 241, 0.2);
+}
+
+.search-bar__input::placeholder {
+  color: #6c757d;
+}
